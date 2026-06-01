@@ -1,5 +1,7 @@
-# Intelligent recommender system for model adaptation in digital twins of oil wells
+AI-based recommendation system for model adaptation in oil well digital twins.
+# Digital Twin Well Recommender
 
+[Live Demo](https://digital-twin-adapt--aysy0131.replit.app)
 This repository contains code fragments, notebooks and experimental results for a master's thesis on an intelligent recommender system for model adaptation in digital twins of oil wells.
 
 ## Project goal
@@ -9,6 +11,11 @@ The goal of the project is to develop an intelligent recommender system that sup
 ## Main components
 
 - Data preprocessing and unification
+- Analyze oil well data.
+- Detect abnormal well behavior.
+- Assess data quality issues.
+- Support model adaptation in digital twins.
+- Generate recommendation logic for well monitoring.
 - Weak label generation
 - Core recommender model
 - Anomaly layer based on the 3W dataset
@@ -48,6 +55,16 @@ The repository includes selected experimental outputs:
 - scikit-learn
 - matplotlib
 - Jupyter Notebook
+
+  ## Project Structure
+
+```text
+notebooks/     Experimental notebooks
+src/           Python modules
+data/          Sample or synthetic data only
+results/       Metrics, outputs, and analysis
+figures/       Charts and visualizations
+docs/          Methodology and project notes
 
 ## Author
 
